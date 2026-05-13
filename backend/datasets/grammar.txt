@@ -1,0 +1,36 @@
+Subject Verb Agreement TOEFL Pattern:
+
+The professor, together with his students, is attending the seminar.
+
+Incorrect:
+The professor, together with his students, are attending the seminar.
+
+Explanation:
+The subject is singular ("professor"), so use singular verb.
+
+---
+
+Inverted Subject TOEFL Pattern:
+
+There are many books on the table.
+
+Explanation:
+Verb follows the real subject after "there".
+
+---
+
+Gerund vs Infinitive TOEFL Pattern:
+
+She enjoys reading books.
+
+Incorrect:
+She enjoys to read books.
+
+---
+
+Parallel Structure TOEFL Pattern:
+
+The manager likes reading, writing, and speaking.
+
+Incorrect:
+The manager likes reading, writing, and to speak.

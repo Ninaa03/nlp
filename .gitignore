@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual Env
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Vectorstore
+backend/vectorstore/
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
